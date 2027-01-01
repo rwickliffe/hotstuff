@@ -17,7 +17,7 @@
     "format": "prettier --write \"**/*.{js,ts,mjs,astro,json}\""
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.8",
+    "@astrojs/cloudflare": "^15.0.0",
     "astro": "^7.4.12"
   },
   "devDependencies": {
